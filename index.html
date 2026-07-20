@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Ruchi provides flavorful recipes inspired by cultures from around the world."
+    >
+
+    <title>Ruchi | Taste, Tradition, and Love</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=IM+Fell+French+Canon+SC&family=Lato:wght@400;700;900&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    >
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="styles/style.css">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+    <header class="site-header">
+
+        <a href="index.html" class="logo-link">
+            <img
+                src="images/logo.jpg"
+                alt="Ruchi logo"
+                class="logo"
+            >
+        </a>
+
+        <nav aria-label="Main navigation">
+            <a href="index.html" class="active">Home</a>
+            <a href="#featured-recipes">Recipes</a>
+            <a href="#about">About</a>
+            <a href="#blog">Blog</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="search-wrapper">
+
+            <label for="recipe-search" class="visually-hidden">
+                Search recipes
+            </label>
+
+            <input
+                type="search"
+                id="recipe-search"
+                placeholder="Search recipes..."
+            >
+
+            <button
+                type="button"
+                id="search-button"
+                aria-label="Search recipes"
+            >
+                <i data-lucide="search"></i>
+            </button>
+
+        </div>
+
+    </header>
+
+    <main>
+
+        <section class="home-hero">
+
+            <div class="home-hero-content">
+
+                <p class="eyebrow">
+                    Taste, Tradition, and Love
+                </p>
+
+                <h1>
+                    Welcome to Ruchi – Where Every Bite Tells a Story!
+                </h1>
+
+                <p>
+                    Ruchi means “taste” in the Telugu language from South India.
+                    At Ruchi, we believe great food brings people together.
+                    Whether you are craving a comforting family favorite, a
+                    quick weekday meal, or a healthy twist on a classic dish,
+                    you will find recipes made with love, flavor, and tradition.
+                </p>
+
+                <p>
+                    Explore easy-to-follow recipes, discover wholesome
+                    ingredients, and enjoy dishes inspired by rich home cooking.
+                </p>
+
+                <a
+                    href="#featured-recipes"
+                    class="primary-button"
+                >
+                    Explore Recipes
+                    <i data-lucide="arrow-right"></i>
+                </a>
+
+            </div>
+
+            <div class="home-hero-image">
+
+                <img
+                    src="images/home-food.jpg"
+                    alt="A colorful table filled with flavorful dishes"
+                >
+
+                <div class="hero-badge">
+                    <i data-lucide="heart"></i>
+                    <span>Made with love</span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="about-section" id="about">
+
+            <div class="section-heading">
+                <p class="eyebrow">Our Story</p>
+                <h2>About Ruchi</h2>
+            </div>
+
+            <div class="about-grid">
+
+                <div class="about-image">
+                    <img
+                        src="images/indian-food-spread.jpg"
+                        alt="A table filled with Indian dishes"
+                    >
+                </div>
+
+                <div class="about-content">
+
+                    <p>
+                        Ruchi is a place for food enthusiasts and home cooks who
+                        enjoy discovering recipes from different cultures.
+                    </p>
+
+                    <p>
+                        From spicy delights to refreshing treats, there is
+                        something for every taste and every occasion. Find
+                        recipes based on your cravings, dietary needs, or the
+                        ingredients you already have.
+                    </p>
+
+                    <p>
+                        Let us turn everyday cooking into a delicious adventure,
+                        because every meal deserves a little extra Ruchi!
+                    </p>
+
+                    <div class="about-highlights">
+
+                        <div>
+                            <i data-lucide="book-open"></i>
+                            <span>Easy instructions</span>
+                        </div>
+
+                        <div>
+                            <i data-lucide="leaf"></i>
+                            <span>Wholesome ingredients</span>
+                        </div>
+
+                        <div>
+                            <i data-lucide="globe-2"></i>
+                            <span>Global flavors</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="category-section">
+
+            <div class="section-heading">
+
+                <p class="eyebrow">
+                    Find Your Favorite
+                </p>
+
+                <h2>
+                    Browse Recipes
+                </h2>
+
+                <p>
+                    Choose a category and discover your next delicious meal.
+                </p>
+
+            </div>
+
+            <div class="category-grid">
+
+                <article class="category-card">
+
+                    <div class="category-icon">
+                        <i data-lucide="soup"></i>
+                    </div>
+
+                    <h3>By Category</h3>
+
+                    <p>
+                        Explore vegetarian, seafood, soups, desserts, and more.
+                    </p>
+
+                    <a href="#featured-recipes">
+                        View recipes
+                        <i data-lucide="arrow-right"></i>
+                    </a>
+
+                </article>
+
+                <article class="category-card">
+
+                    <div class="category-icon">
+                        <i data-lucide="salad"></i>
+                    </div>
+
+                    <h3>Healthy Recipes</h3>
+
+                    <p>
+                        Discover balanced meals made with nourishing ingredients.
+                    </p>
+
+                    <a href="#featured-recipes">
+                        View recipes
+                        <i data-lucide="arrow-right"></i>
+                    </a>
+
+                </article>
+
+                <article class="category-card">
+
+                    <div class="category-icon">
+                        <i data-lucide="clock-3"></i>
+                    </div>
+
+                    <h3>Quick &amp; Easy</h3>
+
+                    <p>
+                        Prepare flavorful meals without spending hours cooking.
+                    </p>
+
+                    <a href="#featured-recipes">
+                        View recipes
+                        <i data-lucide="arrow-right"></i>
+                    </a>
+
+                </article>
+
+                <article class="category-card">
+
+                    <div class="category-icon">
+                        <i data-lucide="shopping-basket"></i>
+                    </div>
+
+                    <h3>Use What You Have</h3>
+
+                    <p>
+                        Find creative recipes using ingredients already at home.
+                    </p>
+
+                    <a href="#featured-recipes">
+                        View recipes
+                        <i data-lucide="arrow-right"></i>
+                    </a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <section
+            class="featured-section"
+            id="featured-recipes"
+        >
+
+            <div class="section-heading">
+
+                <p class="eyebrow">
+                    Made for You
+                </p>
+
+                <h2>
+                    Featured Recipes
+                </h2>
+
+                <p>
+                    Try these balanced and flavorful meals from the Ruchi kitchen.
+                </p>
+
+            </div>
+
+            <div class="featured-grid">
+
+                <article
+                    class="recipe-card"
+                    data-title="malai kofta vegetarian curry brown rice"
+                >
+
+                    <div class="recipe-card-image">
+
+                        <img
+                            src="images/malai-kofta.jpg"
+                            alt="Malai Kofta Curry with brown rice and salad"
+                        >
+
+                        <span class="recipe-tag">
+                            Vegetarian
+                        </span>
+
+                    </div>
+
+                    <div class="recipe-card-content">
+
+                        <h3>
+                            Malai Kofta Curry with Brown Rice &amp; Salad
+                        </h3>
+
+                        <p>
+                            Creamy paneer koftas served with fiber-rich brown
+                            rice and a fresh cucumber, tomato, and onion salad.
+                        </p>
+
+                        <div class="recipe-meta">
+
+                            <span>
+                                <i data-lucide="clock"></i>
+                                50 min
+                            </span>
+
+                            <span>
+                                <i data-lucide="users"></i>
+                                Serves 4
+                            </span>
+
+                        </div>
+
+                        <a
+                            href="page2.html"
+                            class="recipe-link"
+                        >
+                            View Recipe
+                            <i data-lucide="arrow-right"></i>
+                        </a>
+
+                    </div>
+
+                </article>
+
+                <article
+                    class="recipe-card"
+                    data-title="salmon sweet potato broccoli bone broth"
+                >
+
+                    <div class="recipe-card-image">
+
+                        <img
+                            src="images/salmon-plate.jpg"
+                            alt="Salmon with sweet potato and broccoli"
+                        >
+
+                        <span class="recipe-tag">
+                            High Protein
+                        </span>
+
+                    </div>
+
+                    <div class="recipe-card-content">
+
+                        <h3>
+                            Salmon, Sweet Potato &amp; Broccoli Plate
+                        </h3>
+
+                        <p>
+                            A balanced salmon meal with complex carbohydrates,
+                            fiber-rich vegetables, and nourishing bone broth.
+                        </p>
+
+                        <div class="recipe-meta">
+
+                            <span>
+                                <i data-lucide="clock"></i>
+                                45 min
+                            </span>
+
+                            <span>
+                                <i data-lucide="users"></i>
+                                Serves 2
+                            </span>
+
+                        </div>
+
+                        <a
+                            href="page3.html"
+                            class="recipe-link"
+                        >
+                            View Recipe
+                            <i data-lucide="arrow-right"></i>
+                        </a>
+
+                    </div>
+
+                </article>
+
+                <article
+                    class="recipe-card"
+                    data-title="butter chicken bowl indian recipe"
+                >
+
+                    <div class="recipe-card-image">
+
+                        <img
+                            src="images/butter-chicken.jpg"
+                            alt="Butter chicken bowl"
+                        >
+
+                        <span class="recipe-tag">
+                            Coming Soon
+                        </span>
+
+                    </div>
+
+                    <div class="recipe-card-content">
+
+                        <h3>
+                            Healthy Butter Chicken Bowl
+                        </h3>
+
+                        <p>
+                            A lighter version of a comforting Indian favorite
+                            served with rice and colorful vegetables.
+                        </p>
+
+                        <div class="recipe-meta">
+
+                            <span>
+                                <i data-lucide="clock"></i>
+                                40 min
+                            </span>
+
+                            <span>
+                                <i data-lucide="users"></i>
+                                Serves 4
+                            </span>
+
+                        </div>
+
+                        <span class="recipe-link unavailable">
+                            Recipe Coming Soon
+                        </span>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+            <p
+                id="no-results"
+                class="no-results"
+                hidden
+            >
+                No recipes matched your search.
+            </p>
+
+        </section>
+
+        <section class="home-tip">
+
+            <div class="home-tip-icon">
+                <i data-lucide="lightbulb"></i>
+            </div>
+
+            <div>
+
+                <p class="eyebrow">
+                    Ruchi Cooking Tip
+                </p>
+
+                <h2>
+                    Prepare ingredients before you begin cooking
+                </h2>
+
+                <p>
+                    Measuring and organizing ingredients first helps you cook
+                    more confidently, avoid mistakes, and enjoy the process.
+                </p>
+
+            </div>
+
+        </section>
+
+        <section class="blog-section" id="blog">
+
+            <div class="section-heading">
+
+                <p class="eyebrow">
+                    From the Kitchen
+                </p>
+
+                <h2>
+                    Latest Cooking Ideas
+                </h2>
+
+            </div>
+
+            <div class="blog-grid">
+
+                <article>
+                    <i data-lucide="sparkles"></i>
+                    <h3>How to Build a Balanced Plate</h3>
+                    <p>
+                        Combine protein, vegetables, whole grains, and healthy
+                        fats to create a satisfying meal.
+                    </p>
+                </article>
+
+                <article>
+                    <i data-lucide="timer"></i>
+                    <h3>Simple Weeknight Cooking</h3>
+                    <p>
+                        Use meal planning and pantry ingredients to prepare
+                        flavorful dinners more quickly.
+                    </p>
+                </article>
+
+                <article>
+                    <i data-lucide="sprout"></i>
+                    <h3>Cooking with Fresh Ingredients</h3>
+                    <p>
+                        Seasonal vegetables and herbs add flavor, color, and
+                        nutrition to everyday meals.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <section class="newsletter-section">
+
+            <div>
+
+                <p class="eyebrow">
+                    Stay Inspired
+                </p>
+
+                <h2>
+                    Receive New Recipes
+                </h2>
+
+                <p>
+                    Join the Ruchi community and receive delicious recipe ideas.
+                </p>
+
+            </div>
+
+            <form id="newsletter-form">
+
+                <label
+                    for="newsletter-email"
+                    class="visually-hidden"
+                >
+                    Email address
+                </label>
+
+                <input
+                    type="email"
+                    id="newsletter-email"
+                    placeholder="Enter your email address"
+                    required
+                >
+
+                <button type="submit">
+                    Subscribe
+                    <i data-lucide="send"></i>
+                </button>
+
+            </form>
+
+            <p
+                id="newsletter-message"
+                class="newsletter-message"
+                aria-live="polite"
+            ></p>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer" id="contact">
+
+        <div class="footer-grid">
+
+            <div class="footer-brand">
+
+                <img
+                    src="images/logo.jpg"
+                    alt="Ruchi logo"
+                >
+
+                <p>
+                    Flavorful recipes inspired by taste, tradition, and love.
+                </p>
+
+            </div>
+
+            <div>
+
+                <h3>Quick Links</h3>
+
+                <a href="index.html">Home</a>
+                <a href="#featured-recipes">Recipes</a>
+                <a href="#about">About</a>
+                <a href="#blog">Blog</a>
+
+            </div>
+
+            <div>
+
+                <h3>Featured Recipes</h3>
+
+                <a href="page2.html">
+                    Malai Kofta Curry
+                </a>
+
+                <a href="page3.html">
+                    Salmon Plate
+                </a>
+
+            </div>
+
+            <div>
+
+                <h3>Follow Ruchi</h3>
+
+                <div class="footer-socials">
+
+                    <a href="#" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="#" aria-label="Pinterest">
+                        <i class="fa-brands fa-pinterest-p"></i>
+                    </a>
+
+                    <a href="#" aria-label="YouTube">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+                &copy;
+                <span id="current-year"></span>
+                Ruchi | Rebecca Jonnakuti | WDD 130
+            </p>
+
+        </div>
+
+    </footer>
+
+    <script>
+        lucide.createIcons();
+
+        document.getElementById("current-year").textContent =
+            new Date().getFullYear();
+
+        const searchInput =
+            document.getElementById("recipe-search");
+
+        const searchButton =
+            document.getElementById("search-button");
+
+        const recipeCards =
+            document.querySelectorAll(".recipe-card");
+
+        const noResults =
+            document.getElementById("no-results");
+
+        function searchRecipes() {
+            const searchTerm =
+                searchInput.value.toLowerCase().trim();
+
+            let matchingRecipes = 0;
+
+            recipeCards.forEach(function (card) {
+                const recipeTitle =
+                    card.dataset.title.toLowerCase();
+
+                const matches =
+                    recipeTitle.includes(searchTerm);
+
+                card.style.display =
+                    matches ? "block" : "none";
+
+                if (matches) {
+                    matchingRecipes++;
+                }
+            });
+
+            noResults.hidden =
+                matchingRecipes !== 0;
+
+            document
+                .getElementById("featured-recipes")
+                .scrollIntoView({
+                    behavior: "smooth"
+                });
+        }
+
+        searchButton.addEventListener(
+            "click",
+            searchRecipes
+        );
+
+        searchInput.addEventListener(
+            "keydown",
+            function (event) {
+                if (event.key === "Enter") {
+                    event.preventDefault();
+                    searchRecipes();
+                }
+            }
+        );
+
+        const newsletterForm =
+            document.getElementById("newsletter-form");
+
+        const newsletterMessage =
+            document.getElementById("newsletter-message");
+
+        newsletterForm.addEventListener(
+            "submit",
+            function (event) {
+                event.preventDefault();
+
+                newsletterMessage.textContent =
+                    "Thank you for joining the Ruchi community!";
+
+                newsletterForm.reset();
+            }
+        );
+    </script>
+
+</body>
+</html>
